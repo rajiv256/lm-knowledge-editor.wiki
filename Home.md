@@ -1,0 +1,1 @@
+Download the FEVER dataset from the Facebook KILT page using the script (Edit the script into it). The data files are stored into the `data/` folder under `fever_{train/dev/test}.jsonl`,   
